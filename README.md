@@ -5,7 +5,8 @@
 `yolo26-wasm` is a single-page, fully-static WASM/Web test bench for YOLO26
 inference. The Rust/WASM inference core, wasm-bindgen exports and model logic
 come from the upstream [`yolo26-rs`](https://github.com/wzh19960613/yolo26-rs)
-crate; **this repository** owns only the Vite + TypeScript front-end, the
+crate, which is built on [Candle](https://github.com/huggingface/candle);
+**this repository** owns only the Vite + TypeScript front-end, the
 bundled sample images, the bundled N-scale weights and the committed wasm-pack
 output under `src/wasm/`.
 

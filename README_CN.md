@@ -4,7 +4,8 @@
 
 `yolo26-wasm` 是一个单页、纯静态的 WASM/Web YOLO26 推理测试台。Rust/WASM 推理核心、
 wasm-bindgen 导出与模型逻辑均来自上游
-[`yolo26-rs`](https://github.com/wzh19960613/yolo26-rs) crate；**本仓库**仅负责
+[`yolo26-rs`](https://github.com/wzh19960613/yolo26-rs) crate，该 crate 基于
+[Candle](https://github.com/huggingface/candle) 构建；**本仓库**仅负责
 Vite + TypeScript 前端、内置示例图片、内置 N-scale 权重以及 `src/wasm/` 下提交的
 wasm-pack 产物。
 
